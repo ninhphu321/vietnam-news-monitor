@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-12-19T19:02:57.905006+07:00",
+  "day": "2026-12-19",
+  "issues": [
+    {
+      "rank": 1,
+      "id": "sjc-gi-vng",
+      "title": "SJC · Giá vàng",
+      "hot_score": 87.4,
+      "components": {
+        "volume": 100.0,
+        "source": 100.0,
+        "velocity": 36.8,
+        "novelty": 100.0
+      },
+      "article_count": 5,
+      "source_count": 3,
+      "sources": [
+        "CafeBiz",
+        "CafeF",
+        "VietnamNet"
+      ],
+      "first_seen_at": "2026-12-19T01:05:00+07:00",
+      "last_seen_at": "2026-12-19T16:17:00+07:00",
+      "why_hot": [
+        "3 nguồn báo cùng đề cập",
+        "xuất hiện 5 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Giá vàng nhẫn trơn, vàng miếng chiều 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+          "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
+          "source": "CafeF"
+        },
+        {
+          "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải có xu hướng giảm",
+          "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-co-xu-huong-giam-188261218210741481.chn",
+          "source": "CafeF"
+        },
+        {
+          "title": "Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
+          "url": "https://cafebiz.vn/gia-vang-hom-nay-19-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-mat-moc-dinh-tuan-176261219093816994.chn",
+          "source": "CafeBiz"
+        },
+        {
+          "title": "Giá vàng hôm nay 19/12: Vàng miếng SJC và vàng nhẫn hạ nhiệt",
+          "url": "https://vietnamnet.vn/gia-vang-hom-nay-19-12-vang-mieng-sjc-va-vang-nhan-ha-nhiet-2586604.html",
+          "source": "VietnamNet"
+        },
+        {
+          "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+          "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
+          "source": "CafeF"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "global-nim-yt",
+      "title": "Global · Niêm yết",
+      "hot_score": 69.0,
+      "components": {
+        "volume": 60.0,
+        "source": 100.0,
+        "velocity": 100.0,
+        "novelty": 0.0
+      },
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Dân Trí",
+        "Thanh Niên",
+        "Znews"
+      ],
+      "first_seen_at": "2026-12-19T15:05:00+07:00",
+      "last_seen_at": "2026-12-19T18:00:25+07:00",
+      "why_hot": [
+        "3 nguồn báo cùng đề cập",
+        "xuất hiện 3 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Meey Global chọn BNY làm ngân hàng lưu ký trên lộ trình niêm yết Mỹ",
+          "url": "https://znews.vn/meey-global-chon-bny-lam-ngan-hang-luu-ky-tren-lo-trinh-niem-yet-my-post1703553.html",
+          "source": "Znews"
+        },
+        {
+          "title": "Meey Global bước tiếp lộ trình niêm yết Mỹ, chọn BNY làm ngân hàng lưu ký",
+          "url": "https://dantri.com.vn/kinh-doanh/meey-global-buoc-tiep-lo-trinh-niem-yet-my-chon-bny-lam-ngan-hang-luu-ky-20261219155644653.htm",
+          "source": "Dân Trí"
+        },
+        {
+          "title": "Meey Global bước tiếp lộ trình niêm yết Mỹ, chọn BNY làm ngân hàng lưu ký",
+          "url": "https://thanhnien.vn/meey-global-buoc-tiep-lo-trinh-niem-yet-my-chon-bny-lam-ngan-hang-luu-ky-185261219151346626.htm",
+          "source": "Thanh Niên"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "nghin-thu",
+      "title": "Nghiên · Thuế",
+      "hot_score": 56.3,
+      "components": {
+        "volume": 60.0,
+        "source": 100.0,
+        "velocity": 36.7,
+        "novelty": 0.0
+      },
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "FiLi",
+        "Nhân Dân",
+        "Vietstock"
+      ],
+      "first_seen_at": "2026-12-19T08:14:39+07:00",
+      "last_seen_at": "2026-12-19T09:32:00+07:00",
+      "why_hot": [
+        "3 nguồn báo cùng đề cập",
+        "xuất hiện 3 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028",
+          "url": "http://vietstock.vn/2026/12/nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-den-het-thang-62028-758-1525560.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "Nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028",
+          "url": "https://fili.vn/2026/12/nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-den-het-thang-62028-758-1525560.htm",
+          "source": "FiLi"
+        },
+        {
+          "title": "Nghiên cứu tạm dừng áp dụng tạm hoãn xuất cảnh do nợ thuế",
+          "url": "https://nhandan.vn/nghien-cuu-tam-dung-ap-dung-tam-hoan-xuat-canh-do-no-thue-post1011627.html",
+          "source": "Nhân Dân"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "mobifone-nhn-s-lnh-o",
+      "title": "Mobifone · Nhân sự lãnh đạo",
+      "hot_score": 39.4,
+      "components": {
+        "volume": 40.0,
+        "source": 66.7,
+        "velocity": 33.8,
+        "novelty": 0.0
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Vietstock",
+        "Znews"
+      ],
+      "first_seen_at": "2026-12-19T11:14:12+07:00",
+      "last_seen_at": "2026-12-19T11:17:00+07:00",
+      "why_hot": [
+        "2 nguồn báo cùng đề cập",
+        "xuất hiện 2 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám Đốc Công ty Cổ phần Thanh toán số Mobifone (MDP)",
+          "url": "http://vietstock.vn/2026/12/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-737-1525593.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "Bà Đặng Tuyết Dung làm Tổng giám đốc Công ty Thanh toán số MobiFone",
+          "url": "https://znews.vn/ba-dang-tuyet-dung-lam-tong-giam-doc-cong-ty-thanh-toan-so-mobifone-post1704447.html",
+          "source": "Znews"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "mdp-nhn-s-lnh-o",
+      "title": "MDP · Nhân sự lãnh đạo",
+      "hot_score": 38.5,
+      "components": {
+        "volume": 40.0,
+        "source": 66.7,
+        "velocity": 29.3,
+        "novelty": 0.0
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Thanh Niên",
+        "Vietstock"
+      ],
+      "first_seen_at": "2026-12-19T10:02:00+07:00",
+      "last_seen_at": "2026-12-19T11:17:00+07:00",
+      "why_hot": [
+        "2 nguồn báo cùng đề cập",
+        "xuất hiện 2 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám Đốc Công ty Cổ phần Thanh toán số Mobifone (MDP)",
+          "url": "http://vietstock.vn/2026/12/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-737-1525593.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng giám đốc MDP",
+          "url": "https://thanhnien.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-mdp-185261219100940733.htm",
+          "source": "Thanh Niên"
+        }
+      ]
+    }
+  ]
+}

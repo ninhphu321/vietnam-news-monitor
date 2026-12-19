@@ -1,0 +1,878 @@
+{
+  "generated_at": "2026-12-19T19:02:57.905006+07:00",
+  "daily": {
+    "2023-08-18": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 3
+      },
+      "topics": {}
+    },
+    "2023-09-01": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2023-09-15": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2024-09-09": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-03-20": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-03-24": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-04-21": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-05-04": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 2
+      },
+      "topics": {}
+    },
+    "2026-05-08": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-05-15": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-07-25": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-07-27": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-08-01": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-08-29": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1
+      },
+      "topics": {}
+    },
+    "2026-11-01": {
+      "sources": {
+        "VietnamNet": 2
+      },
+      "topics": {}
+    },
+    "2026-11-02": {
+      "sources": {
+        "VietnamNet": 18
+      },
+      "topics": {
+        "chi nhánh": 1,
+        "chứng khoán": 1,
+        "giá vàng": 3,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1
+      }
+    },
+    "2026-11-03": {
+      "sources": {
+        "VietnamNet": 17
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-04": {
+      "sources": {
+        "VietnamNet": 23
+      },
+      "topics": {
+        "chi nhánh": 1,
+        "giá vàng": 3,
+        "lãi suất": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-05": {
+      "sources": {
+        "VietnamNet": 22,
+        "Đầu tư Chứng khoán": 2
+      },
+      "topics": {
+        "cổ tức": 2,
+        "giá vàng": 1,
+        "khởi tố": 1,
+        "lãi suất": 1,
+        "niêm yết": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-06": {
+      "sources": {
+        "VietnamNet": 22
+      },
+      "topics": {
+        "bất động sản": 1,
+        "chứng khoán": 1,
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1,
+        "thuế": 2
+      }
+    },
+    "2026-11-07": {
+      "sources": {
+        "VietnamNet": 6
+      },
+      "topics": {
+        "giá vàng": 2,
+        "nhân sự lãnh đạo": 1
+      }
+    },
+    "2026-11-08": {
+      "sources": {
+        "VietnamNet": 9
+      },
+      "topics": {
+        "giá vàng": 2,
+        "khởi tố": 1
+      }
+    },
+    "2026-11-09": {
+      "sources": {
+        "VietnamNet": 23
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 2
+      }
+    },
+    "2026-11-10": {
+      "sources": {
+        "VietnamNet": 16
+      },
+      "topics": {
+        "bất động sản": 1,
+        "chứng khoán": 2,
+        "lãi suất": 1
+      }
+    },
+    "2026-11-11": {
+      "sources": {
+        "VietnamNet": 25
+      },
+      "topics": {
+        "fed": 1,
+        "giá vàng": 3,
+        "khối ngoại": 1,
+        "lãi suất": 3
+      }
+    },
+    "2026-11-12": {
+      "sources": {
+        "VietnamNet": 23
+      },
+      "topics": {
+        "chi nhánh": 1,
+        "giá vàng": 2,
+        "lãi suất": 2,
+        "trái phiếu": 1
+      }
+    },
+    "2026-11-13": {
+      "sources": {
+        "VietnamNet": 17
+      },
+      "topics": {
+        "giá vàng": 2,
+        "lãi suất": 4,
+        "nhân sự lãnh đạo": 1
+      }
+    },
+    "2026-11-14": {
+      "sources": {
+        "VietnamNet": 8
+      },
+      "topics": {
+        "giá vàng": 2
+      }
+    },
+    "2026-11-15": {
+      "sources": {
+        "VietnamNet": 7
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 1
+      }
+    },
+    "2026-11-16": {
+      "sources": {
+        "VietnamNet": 25
+      },
+      "topics": {
+        "chứng khoán": 3,
+        "giá vàng": 1,
+        "lãi suất": 4,
+        "nhân sự lãnh đạo": 1,
+        "thuế": 1,
+        "tuyển dụng": 1
+      }
+    },
+    "2026-11-17": {
+      "sources": {
+        "VietnamNet": 22
+      },
+      "topics": {
+        "chi nhánh": 1,
+        "giá vàng": 3,
+        "nhân sự lãnh đạo": 1,
+        "tín dụng": 1
+      }
+    },
+    "2026-11-18": {
+      "sources": {
+        "VietnamNet": 22
+      },
+      "topics": {
+        "bất động sản": 1,
+        "giá vàng": 2,
+        "lãi suất": 3,
+        "nhân sự lãnh đạo": 2,
+        "thuế": 1,
+        "tín dụng": 1
+      }
+    },
+    "2026-11-19": {
+      "sources": {
+        "VietnamNet": 21
+      },
+      "topics": {
+        "giá vàng": 2,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1,
+        "niêm yết": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-20": {
+      "sources": {
+        "VietnamNet": 22,
+        "Đầu tư Chứng khoán": 1
+      },
+      "topics": {
+        "giá vàng": 3,
+        "lãi suất": 3,
+        "thuế": 1,
+        "tăng vốn": 1
+      }
+    },
+    "2026-11-21": {
+      "sources": {
+        "VietnamNet": 12
+      },
+      "topics": {
+        "giá vàng": 2,
+        "nhân sự lãnh đạo": 2,
+        "thuế": 1
+      }
+    },
+    "2026-11-22": {
+      "sources": {
+        "VietnamNet": 8
+      },
+      "topics": {
+        "giá vàng": 1,
+        "nợ xấu": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-23": {
+      "sources": {
+        "VietnamNet": 21
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 2,
+        "thuế": 1
+      }
+    },
+    "2026-11-24": {
+      "sources": {
+        "VietnamNet": 10
+      },
+      "topics": {
+        "giá vàng": 2,
+        "nhân sự lãnh đạo": 1,
+        "thuế": 1
+      }
+    },
+    "2026-11-25": {
+      "sources": {
+        "VietnamNet": 22
+      },
+      "topics": {
+        "bất động sản": 1,
+        "giá vàng": 2,
+        "lãi suất": 1
+      }
+    },
+    "2026-11-26": {
+      "sources": {
+        "VietnamNet": 48
+      },
+      "topics": {
+        "chứng khoán": 2,
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "thuế": 2,
+        "tăng vốn": 1
+      }
+    },
+    "2026-11-27": {
+      "sources": {
+        "VietnamNet": 41
+      },
+      "topics": {
+        "giá vàng": 1,
+        "khởi tố": 1,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1,
+        "thuế": 3
+      }
+    },
+    "2026-11-28": {
+      "sources": {
+        "VietnamNet": 16
+      },
+      "topics": {
+        "cổ tức": 1,
+        "giá vàng": 1
+      }
+    },
+    "2026-11-29": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 12
+      },
+      "topics": {
+        "giá vàng": 1,
+        "khởi tố": 1,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1
+      }
+    },
+    "2026-11-30": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 23
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "giá vàng": 3,
+        "lãi suất": 2,
+        "thuế": 2
+      }
+    },
+    "2026-12-01": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 50
+      },
+      "topics": {
+        "fed": 1,
+        "giá vàng": 1,
+        "lãi suất": 3,
+        "thuế": 2,
+        "tín dụng": 1
+      }
+    },
+    "2026-12-02": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 2,
+        "VietnamNet": 26
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "fed": 1,
+        "giá vàng": 2,
+        "lãi suất": 2
+      }
+    },
+    "2026-12-03": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 30
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "thuế": 1,
+        "tăng vốn": 1
+      }
+    },
+    "2026-12-04": {
+      "sources": {
+        "VietnamNet": 23
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 1,
+        "thuế": 1
+      }
+    },
+    "2026-12-05": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 15
+      },
+      "topics": {
+        "giá vàng": 2,
+        "lãi suất": 1,
+        "tín dụng": 2
+      }
+    },
+    "2026-12-06": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 13
+      },
+      "topics": {
+        "giá vàng": 2,
+        "nợ xấu": 1,
+        "thuế": 4,
+        "tín dụng": 1
+      }
+    },
+    "2026-12-07": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 14,
+        "Đầu tư Chứng khoán": 1
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "lãi suất": 1,
+        "thuế": 1
+      }
+    },
+    "2026-12-08": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 2,
+        "VietnamNet": 27
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "giá vàng": 2,
+        "lãi suất": 1,
+        "thuế": 1,
+        "trái phiếu": 1
+      }
+    },
+    "2026-12-09": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 24,
+        "Đầu tư Chứng khoán": 1
+      },
+      "topics": {
+        "giá vàng": 1,
+        "lãi suất": 2,
+        "nhân sự lãnh đạo": 2,
+        "sáp nhập": 1,
+        "thuế": 3
+      }
+    },
+    "2026-12-10": {
+      "sources": {
+        "Báo Đầu tư": 1,
+        "Diễn đàn Doanh nghiệp": 1,
+        "SGGP": 6,
+        "VietnamNet": 26,
+        "Đầu tư Chứng khoán": 3
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "fed": 1,
+        "giá vàng": 3,
+        "lãi suất": 2
+      }
+    },
+    "2026-12-11": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 3,
+        "SGGP": 6,
+        "VietnamNet": 33,
+        "VnEconomy": 4,
+        "VnExpress Intl": 3
+      },
+      "topics": {
+        "bất động sản": 1,
+        "fed": 1,
+        "giá vàng": 3,
+        "lãi suất": 1,
+        "nhân sự lãnh đạo": 2,
+        "thuế": 1,
+        "trái phiếu": 1,
+        "tăng vốn": 1
+      }
+    },
+    "2026-12-12": {
+      "sources": {
+        "SGGP": 6,
+        "VietnamNet": 19,
+        "VnEconomy": 3,
+        "VnExpress Intl": 4,
+        "Đầu tư Chứng khoán": 2
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "fed": 1,
+        "giá vàng": 1,
+        "lãi suất": 1,
+        "trái phiếu": 2
+      }
+    },
+    "2026-12-13": {
+      "sources": {
+        "Diễn đàn Doanh nghiệp": 1,
+        "VietnamNet": 8,
+        "VnEconomy": 1,
+        "VnExpress Intl": 2,
+        "Đầu tư Chứng khoán": 4
+      },
+      "topics": {
+        "chứng khoán": 2,
+        "giá vàng": 1,
+        "thuế": 1,
+        "trái phiếu": 1
+      }
+    },
+    "2026-12-14": {
+      "sources": {
+        "SGGP": 8,
+        "VietnamNet": 23,
+        "VnEconomy": 5,
+        "VnExpress Intl": 13,
+        "Đầu tư Chứng khoán": 3
+      },
+      "topics": {
+        "chứng khoán": 1,
+        "giá vàng": 4,
+        "lãi suất": 2,
+        "nhân sự lãnh đạo": 4,
+        "niêm yết": 1,
+        "thuế": 2,
+        "tín dụng": 1
+      }
+    },
+    "2026-12-15": {
+      "sources": {
+        "Chính phủ": 15,
+        "Diễn đàn Doanh nghiệp": 1,
+        "Người Quan Sát": 10,
+        "SGGP": 9,
+        "VietnamBiz": 8,
+        "VietnamNet": 23,
+        "VnEconomy": 9,
+        "VnExpress": 13,
+        "VnExpress Intl": 11,
+        "Đầu tư Chứng khoán": 12
+      },
+      "topics": {
+        "chứng khoán": 4,
+        "fed": 3,
+        "giá vàng": 4,
+        "lãi suất": 2,
+        "mua ròng": 1,
+        "nhân sự lãnh đạo": 2,
+        "niêm yết": 1,
+        "thoái vốn": 2,
+        "thuế": 3,
+        "trái phiếu": 2,
+        "tín dụng": 2,
+        "tăng vốn": 1,
+        "tỷ giá": 1
+      }
+    },
+    "2026-12-16": {
+      "sources": {
+        "Báo Đầu tư": 9,
+        "CafeF": 17,
+        "Chính phủ": 13,
+        "Diễn đàn Doanh nghiệp": 1,
+        "Dân Trí": 37,
+        "FiLi": 1,
+        "Người Quan Sát": 19,
+        "SGGP": 7,
+        "Thanh Niên": 2,
+        "VTV": 8,
+        "VietnamBiz": 8,
+        "VietnamNet": 19,
+        "VnEconomy": 8,
+        "VnExpress": 13,
+        "VnExpress Intl": 11,
+        "Đầu tư Chứng khoán": 12
+      },
+      "topics": {
+        "bán ròng": 1,
+        "bất động sản": 4,
+        "chứng khoán": 7,
+        "fed": 1,
+        "giá vàng": 8,
+        "khối ngoại": 2,
+        "lãi suất": 5,
+        "nhân sự lãnh đạo": 2,
+        "niêm yết": 1,
+        "nợ xấu": 1,
+        "thuế": 6,
+        "trái phiếu": 2,
+        "tín dụng": 5,
+        "tăng vốn": 7,
+        "tỷ giá": 3
+      }
+    },
+    "2026-12-17": {
+      "sources": {
+        "Báo Đầu tư": 10,
+        "CafeF": 19,
+        "Chính phủ": 9,
+        "Diễn đàn Doanh nghiệp": 9,
+        "Dân Trí": 30,
+        "FiLi": 5,
+        "Người Quan Sát": 82,
+        "Nhân Dân": 13,
+        "SGGP": 4,
+        "Thanh Niên": 29,
+        "Tiền Phong": 19,
+        "Tuổi Trẻ": 7,
+        "VTV": 20,
+        "VietnamBiz": 10,
+        "VietnamNet": 31,
+        "VnEconomy": 12,
+        "VnExpress": 16,
+        "VnExpress Intl": 7,
+        "Znews": 20,
+        "Đầu tư Chứng khoán": 15
+      },
+      "topics": {
+        "bán ròng": 2,
+        "bất động sản": 6,
+        "chi nhánh": 1,
+        "chứng khoán": 13,
+        "cổ tức": 1,
+        "giá vàng": 10,
+        "khối ngoại": 3,
+        "khởi tố": 1,
+        "lãi suất": 4,
+        "nhân sự lãnh đạo": 5,
+        "niêm yết": 6,
+        "thuế": 24,
+        "trái phiếu": 3,
+        "tín dụng": 1,
+        "tăng vốn": 2,
+        "tỷ giá": 7
+      }
+    },
+    "2026-12-18": {
+      "sources": {
+        "Báo Đầu tư": 7,
+        "CafeBiz": 4,
+        "CafeF": 13,
+        "Chính phủ": 12,
+        "Diễn đàn Doanh nghiệp": 2,
+        "Dân Trí": 34,
+        "FiLi": 4,
+        "Người Quan Sát": 84,
+        "Nhân Dân": 36,
+        "SGGP": 4,
+        "Thanh Niên": 18,
+        "Tiền Phong": 30,
+        "Tuổi Trẻ": 42,
+        "VTV": 22,
+        "VietnamBiz": 4,
+        "VietnamNet": 25,
+        "VietnamPlus": 50,
+        "Vietstock": 30,
+        "VnEconomy": 8,
+        "VnExpress": 15,
+        "VnExpress Intl": 9,
+        "Znews": 30,
+        "Đầu tư Chứng khoán": 13
+      },
+      "topics": {
+        "bán ròng": 3,
+        "bất động sản": 11,
+        "chứng khoán": 27,
+        "cổ tức": 5,
+        "fed": 2,
+        "giá vàng": 18,
+        "khối ngoại": 7,
+        "lãi suất": 22,
+        "mua ròng": 4,
+        "nhân sự lãnh đạo": 11,
+        "niêm yết": 1,
+        "sáp nhập": 4,
+        "thuế": 17,
+        "trái phiếu": 5,
+        "tín dụng": 4,
+        "tăng vốn": 4,
+        "tỷ giá": 7
+      }
+    },
+    "2026-12-19": {
+      "sources": {
+        "Báo Đầu tư": 1,
+        "CafeBiz": 8,
+        "CafeF": 13,
+        "Chính phủ": 3,
+        "Diễn đàn Doanh nghiệp": 1,
+        "Dân Trí": 26,
+        "FiLi": 2,
+        "Người Quan Sát": 43,
+        "Nhân Dân": 16,
+        "SGGP": 3,
+        "Thanh Niên": 22,
+        "Tiền Phong": 26,
+        "Tuổi Trẻ": 20,
+        "VTV": 11,
+        "VietnamBiz": 2,
+        "VietnamNet": 13,
+        "VietnamPlus": 26,
+        "Vietstock": 30,
+        "VnEconomy": 2,
+        "VnExpress": 13,
+        "VnExpress Intl": 5,
+        "Znews": 19,
+        "Đầu tư Chứng khoán": 3
+      },
+      "topics": {
+        "bán ròng": 1,
+        "bất động sản": 5,
+        "chi nhánh": 1,
+        "chứng khoán": 8,
+        "cổ tức": 1,
+        "fed": 2,
+        "giá vàng": 14,
+        "lãi suất": 11,
+        "mua ròng": 1,
+        "nhân sự lãnh đạo": 6,
+        "niêm yết": 4,
+        "nợ xấu": 1,
+        "thuế": 14,
+        "trái phiếu": 2,
+        "tín dụng": 3,
+        "tăng vốn": 1,
+        "tỷ giá": 1
+      }
+    }
+  },
+  "issue_history": [
+    {
+      "day": "2026-12-19",
+      "issue_id": "sjc-gi-vng",
+      "title": "SJC · Giá vàng",
+      "rank": 1,
+      "hot_score": 87.3,
+      "article_count": 5,
+      "source_count": 3,
+      "first_seen_at": "2026-12-19T01:05:00+07:00",
+      "last_seen_at": "2026-12-19T16:17:00+07:00",
+      "updated_at": "2026-12-19T19:01:37.992627+07:00"
+    },
+    {
+      "day": "2026-12-19",
+      "issue_id": "global-nim-yt",
+      "title": "Global · Niêm yết",
+      "rank": 1,
+      "hot_score": 84.0,
+      "article_count": 3,
+      "source_count": 3,
+      "first_seen_at": "2026-12-19T15:05:00+07:00",
+      "last_seen_at": "2026-12-19T18:00:25+07:00",
+      "updated_at": "2026-12-19T18:46:06.486887+07:00"
+    },
+    {
+      "day": "2026-12-19",
+      "issue_id": "bny-nim-yt",
+      "title": "BNY · Niêm yết",
+      "rank": 2,
+      "hot_score": 69.0,
+      "article_count": 3,
+      "source_count": 3,
+      "first_seen_at": "2026-12-19T15:05:00+07:00",
+      "last_seen_at": "2026-12-19T18:00:25+07:00",
+      "updated_at": "2026-12-19T19:01:37.992627+07:00"
+    },
+    {
+      "day": "2026-12-19",
+      "issue_id": "nghin-thu",
+      "title": "Nghiên · Thuế",
+      "rank": 3,
+      "hot_score": 56.3,
+      "article_count": 3,
+      "source_count": 3,
+      "first_seen_at": "2026-12-19T08:14:39+07:00",
+      "last_seen_at": "2026-12-19T09:32:00+07:00",
+      "updated_at": "2026-12-19T19:01:37.992627+07:00"
+    },
+    {
+      "day": "2026-12-19",
+      "issue_id": "mobifone-nhn-s-lnh-o",
+      "title": "Mobifone · Nhân sự lãnh đạo",
+      "rank": 4,
+      "hot_score": 39.4,
+      "article_count": 2,
+      "source_count": 2,
+      "first_seen_at": "2026-12-19T11:14:12+07:00",
+      "last_seen_at": "2026-12-19T11:17:00+07:00",
+      "updated_at": "2026-12-19T19:01:37.992627+07:00"
+    },
+    {
+      "day": "2026-12-19",
+      "issue_id": "mdp-nhn-s-lnh-o",
+      "title": "MDP · Nhân sự lãnh đạo",
+      "rank": 5,
+      "hot_score": 38.5,
+      "article_count": 2,
+      "source_count": 2,
+      "first_seen_at": "2026-12-19T10:02:00+07:00",
+      "last_seen_at": "2026-12-19T11:17:00+07:00",
+      "updated_at": "2026-12-19T19:01:37.992627+07:00"
+    }
+  ]
+}

@@ -1,0 +1,1513 @@
+{
+  "generated_at": "2026-12-19T19:02:57.905006+07:00",
+  "watchlist": {
+    "own": [],
+    "competitors": []
+  },
+  "share_of_voice_7d": [
+    {
+      "brand": "MB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 16,
+      "sources": 7,
+      "share": 0.1053,
+      "tone": {
+        "positive": 4,
+        "negative": 0,
+        "neutral": 12
+      },
+      "previous_period_mentions": 3,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "brand": "Nam A Bank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 12,
+      "sources": 9,
+      "share": 0.0789,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 10
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        3,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "brand": "Techcombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 12,
+      "sources": 6,
+      "share": 0.0789,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 12
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        5,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "VPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 10,
+      "sources": 4,
+      "share": 0.0658,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "Agribank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 9,
+      "sources": 8,
+      "share": 0.0592,
+      "tone": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 6
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "brand": "Ngân hàng Nhà nước",
+      "role": "other",
+      "kind": "regulator",
+      "mentions": 9,
+      "sources": 6,
+      "share": 0.0592,
+      "tone": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 7
+      },
+      "previous_period_mentions": 2,
+      "daily_14d": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "brand": "Sacombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 3,
+      "share": 0.0526,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 7
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "brand": "TPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 6,
+      "share": 0.0526,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 7
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "brand": "VietinBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 5,
+      "share": 0.0526,
+      "tone": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 5
+      },
+      "previous_period_mentions": 3,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "brand": "ACB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 7,
+      "sources": 2,
+      "share": 0.0461,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 5
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "brand": "NCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 7,
+      "sources": 6,
+      "share": 0.0461,
+      "tone": {
+        "positive": 5,
+        "negative": 0,
+        "neutral": 2
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "SHB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 6,
+      "sources": 2,
+      "share": 0.0395,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 6
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "Vietcombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 6,
+      "sources": 2,
+      "share": 0.0395,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 6
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "HDBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 5,
+      "sources": 2,
+      "share": 0.0329,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 4
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "SCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 5,
+      "sources": 3,
+      "share": 0.0329,
+      "tone": {
+        "positive": 0,
+        "negative": 4,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "brand": "VIB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 4,
+      "sources": 4,
+      "share": 0.0263,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 4
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "BIDV",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 2,
+      "share": 0.0197,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 3
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "Kienlongbank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 2,
+      "share": 0.0197,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 2
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "brand": "LPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 2,
+      "share": 0.0197,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 2
+      },
+      "previous_period_mentions": 3,
+      "daily_14d": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "SeABank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 3,
+      "share": 0.0197,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "ABBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 2,
+      "sources": 2,
+      "share": 0.0132,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 2
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "MSB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 2,
+      "sources": 2,
+      "share": 0.0132,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "OCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 2,
+      "sources": 2,
+      "share": 0.0132,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "brand": "PVcomBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 1,
+      "sources": 1,
+      "share": 0.0066,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "Vietbank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 1,
+      "sources": 1,
+      "share": 0.0066,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "share_of_voice_30d": [
+    {
+      "brand": "MB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 19,
+      "sources": 7,
+      "share": 0.0969,
+      "tone": {
+        "positive": 5,
+        "negative": 0,
+        "neutral": 14
+      },
+      "previous_period_mentions": 2,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "brand": "VietinBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 15,
+      "sources": 6,
+      "share": 0.0765,
+      "tone": {
+        "positive": 4,
+        "negative": 0,
+        "neutral": 11
+      },
+      "previous_period_mentions": 5,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "brand": "Techcombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 14,
+      "sources": 6,
+      "share": 0.0714,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 13
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        5,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "Agribank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 13,
+      "sources": 9,
+      "share": 0.0663,
+      "tone": {
+        "positive": 4,
+        "negative": 1,
+        "neutral": 8
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "brand": "Nam A Bank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 13,
+      "sources": 10,
+      "share": 0.0663,
+      "tone": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 10
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        3,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "brand": "VPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 13,
+      "sources": 5,
+      "share": 0.0663,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 11
+      },
+      "previous_period_mentions": 4,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "Ngân hàng Nhà nước",
+      "role": "other",
+      "kind": "regulator",
+      "mentions": 12,
+      "sources": 7,
+      "share": 0.0612,
+      "tone": {
+        "positive": 1,
+        "negative": 3,
+        "neutral": 8
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "brand": "LPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 9,
+      "sources": 2,
+      "share": 0.0459,
+      "tone": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 6
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "Vietcombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 9,
+      "sources": 3,
+      "share": 0.0459,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 9
+      },
+      "previous_period_mentions": 2,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "ACB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 3,
+      "share": 0.0408,
+      "tone": {
+        "positive": 2,
+        "negative": 1,
+        "neutral": 5
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "brand": "HDBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 3,
+      "share": 0.0408,
+      "tone": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 5
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "NCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 7,
+      "share": 0.0408,
+      "tone": {
+        "positive": 5,
+        "negative": 0,
+        "neutral": 3
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "SHB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 3,
+      "share": 0.0408,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 8
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "brand": "Sacombank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 3,
+      "share": 0.0408,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 7
+      },
+      "previous_period_mentions": 2,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "brand": "TPBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 8,
+      "sources": 6,
+      "share": 0.0408,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 7
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "brand": "SCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 6,
+      "sources": 3,
+      "share": 0.0306,
+      "tone": {
+        "positive": 0,
+        "negative": 4,
+        "neutral": 2
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "brand": "BIDV",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 4,
+      "sources": 3,
+      "share": 0.0204,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 4
+      },
+      "previous_period_mentions": 2,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "VIB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 4,
+      "sources": 4,
+      "share": 0.0204,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 4
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "ABBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 3,
+      "share": 0.0153,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 3
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "Kienlongbank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 2,
+      "share": 0.0153,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 2
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "brand": "MSB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 3,
+      "share": 0.0153,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 1,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "SeABank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 3,
+      "sources": 3,
+      "share": 0.0153,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "OCB",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 2,
+      "sources": 2,
+      "share": 0.0102,
+      "tone": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "brand": "Vietbank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 2,
+      "sources": 2,
+      "share": 0.0102,
+      "tone": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "brand": "PVcomBank",
+      "role": "other",
+      "kind": "bank",
+      "mentions": 1,
+      "sources": 1,
+      "share": 0.0051,
+      "tone": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      },
+      "previous_period_mentions": 0,
+      "daily_14d": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "crisis_alerts": [],
+  "note": "Tone labels are keyword-based estimates from headlines only."
+}
