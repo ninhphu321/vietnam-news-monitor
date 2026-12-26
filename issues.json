@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-26T23:32:41.737992+07:00",
+  "day": "2026-12-26",
+  "issues": [
+    {
+      "rank": 1,
+      "id": "sjc-gi-vng",
+      "title": "SJC · Giá vàng",
+      "hot_score": 81.4,
+      "components": {
+        "volume": 100.0,
+        "source": 100.0,
+        "velocity": 82.2,
+        "novelty": 0.0
+      },
+      "article_count": 7,
+      "source_count": 5,
+      "sources": [
+        "CafeF",
+        "Dân Trí",
+        "Nhân Dân",
+        "Tiền Phong",
+        "Vietstock"
+      ],
+      "first_seen_at": "2026-12-26T01:25:00+07:00",
+      "last_seen_at": "2026-12-26T14:42:38+07:00",
+      "why_hot": [
+        "5 nguồn báo cùng đề cập",
+        "xuất hiện 7 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Giá vàng ngày 26/12: Vàng miếng SJC bán ra ở mức 135,5 triệu đồng/lượng",
+          "url": "https://nhandan.vn/gia-vang-ngay-2612-vang-mieng-sjc-ban-ra-o-muc-1355-trieu-dongluong-post1013481.html",
+          "source": "Nhân Dân"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn chiều 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-26-12-tai-sjc-doji-pnj-phu-quy-bao-tin-manh-hai-va-bao-tin-minh-chau-188261226002536551.chn",
+          "source": "CafeF"
+        },
+        {
+          "title": "Giá vàng cuối tuần: SJC bất động, vàng nhẫn giảm giá",
+          "url": "http://vietstock.vn/2026/12/gia-vang-cuoi-tuan-sjc-bat-dong-vang-nhan-giam-gia-759-1527939.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "Giá vàng SJC đứng yên, vẫn cao hơn thế giới khoảng 21 triệu đồng/lượng",
+          "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-dung-yen-van-cao-hon-the-gioi-khoang-21-trieu-dongluong-20261226091631513.htm",
+          "source": "Dân Trí"
+        },
+        {
+          "title": "Giá vàng cuối tuần: SJC bất động, vàng nhẫn giảm",
+          "url": "https://tienphong.vn/gia-vang-cuoi-tuan-sjc-bat-dong-vang-nhan-giam-post1906473.tpo",
+          "source": "Tiền Phong"
+        },
+        {
+          "title": "Giá vàng cuối tuần: SJC bất động, vàng nhẫn giảm giá",
+          "url": "https://tienphong.vn/gia-vang-cuoi-tuan-sjc-bat-dong-vang-nhan-giam-gia-post1906473.tpo",
+          "source": "Tiền Phong"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn ngày 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-26-12-tai-sjc-doji-pnj-phu-quy-bao-tin-manh-hai-va-bao-tin-minh-chau-188261226002536551.chn",
+          "source": "CafeF"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "vat-thu",
+      "title": "VAT · Thuế",
+      "hot_score": 62.8,
+      "components": {
+        "volume": 57.1,
+        "source": 80.0,
+        "velocity": 100.0,
+        "novelty": 0.0
+      },
+      "article_count": 4,
+      "source_count": 4,
+      "sources": [
+        "Chính phủ",
+        "Dân Trí",
+        "Tuổi Trẻ",
+        "VTV"
+      ],
+      "first_seen_at": "2026-12-26T13:09:00+07:00",
+      "last_seen_at": "2026-12-26T15:00:00+07:00",
+      "why_hot": [
+        "4 nguồn báo cùng đề cập",
+        "xuất hiện 4 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Từ 1/1/2027, nhiều hàng hóa, dịch vụ nào trở lại thuế VAT 10%",
+          "url": "https://baochinhphu.vn/tu-1-1-2027-nhieu-hang-hoa-dich-vu-nao-tro-lai-thue-vat-10-102261226152655634.htm",
+          "source": "Chính phủ"
+        },
+        {
+          "title": "Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%",
+          "url": "https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm",
+          "source": "Tuổi Trẻ"
+        },
+        {
+          "title": "Bộ Tài chính chỉ đạo triển khai mức thuế VAT 10% từ đầu năm 2027",
+          "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-chi-dao-trien-khai-muc-thue-vat-10-tu-dau-nam-2027-20261226123803597.htm",
+          "source": "Dân Trí"
+        },
+        {
+          "title": "Từ 1/1/2027, nhiều hàng hóa, dịch vụ trở lại thuế VAT 10%",
+          "url": "https://vtv.vn/tu-1-1-2027-nhieu-hang-hoa-dich-vu-tro-lai-thue-vat-10-100261226121733049.htm",
+          "source": "VTV"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "vn-chng-khon",
+      "title": "VN · Chứng khoán",
+      "hot_score": 58.8,
+      "components": {
+        "volume": 42.9,
+        "source": 60.0,
+        "velocity": 58.4,
+        "novelty": 100.0
+      },
+      "article_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Báo Đầu tư",
+        "VietnamPlus",
+        "Vietstock"
+      ],
+      "first_seen_at": "2026-12-26T10:12:05+07:00",
+      "last_seen_at": "2026-12-26T20:30:00+07:00",
+      "why_hot": [
+        "3 nguồn báo cùng đề cập",
+        "xuất hiện 3 bài trong ngày",
+        "số lượng bài tăng nhanh trong khoảng thời gian gần đây",
+        "có 1 nguồn mới bắt đầu đề cập gần đây"
+      ],
+      "articles": [
+        {
+          "title": "VN-Index mất mốc 1,600 dưới sức ép lan rộng, THD, BAB kéo HNX-Index trước khi chuyển sàn",
+          "url": "http://vietstock.vn/2026/12/vn-index-mat-moc-1600-duoi-suc-ep-lan-rong-thd-bab-keo-hnx-index-truoc-khi-chuyen-san-830-1528079.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "VN-Index trước phép thử sức bền của dòng tiền bắt đáy",
+          "url": "https://baodautu.vn/vn-index-truoc-phep-thu-suc-ben-cua-dong-tien-bat-day-d765635.html",
+          "source": "Báo Đầu tư"
+        },
+        {
+          "title": "Lực cầu quay trở lại sớm hơn kỳ vọng, VN-Index kiểm chứng mốc 1.600 điểm",
+          "url": "https://www.vietnamplus.vn/luc-cau-quay-tro-lai-som-hon-ky-vong-vn-index-kiem-chung-moc-1600-diem-post1156850.vnp",
+          "source": "VietnamPlus"
+        }
+      ]
+    }
+  ]
+}
