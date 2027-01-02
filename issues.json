@@ -1,0 +1,78 @@
+{
+  "generated_at": "2027-01-02T21:03:28.894185+07:00",
+  "day": "2027-01-02",
+  "issues": [
+    {
+      "rank": 1,
+      "id": "philippines-thu",
+      "title": "Philippines · Thuế",
+      "hot_score": 85.0,
+      "components": {
+        "volume": 100.0,
+        "source": 100.0,
+        "velocity": 100.0,
+        "novelty": 0.0
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "VietnamPlus",
+        "Vietstock"
+      ],
+      "first_seen_at": "2027-01-02T11:35:39+07:00",
+      "last_seen_at": "2027-01-02T13:59:58+07:00",
+      "why_hot": [
+        "2 nguồn báo cùng đề cập",
+        "xuất hiện 2 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Philippines nâng thuế nhập khẩu gạo lên 20% để bảo vệ nông dân",
+          "url": "http://vietstock.vn/2027/01/philippines-nang-thue-nhap-khau-gao-len-20-de-bao-ve-nong-dan-118-1530363.htm",
+          "source": "Vietstock"
+        },
+        {
+          "title": "Philippines nâng thuế nhập khẩu gạo lên 20% để bảo vệ nông dân",
+          "url": "https://www.vietnamplus.vn/philippines-nang-thue-nhap-khau-gao-len-20-de-bao-ve-nong-dan-post1157977.vnp",
+          "source": "VietnamPlus"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "evergrande-bt-ng-sn",
+      "title": "Evergrande · Bất động sản",
+      "hot_score": 84.4,
+      "components": {
+        "volume": 100.0,
+        "source": 100.0,
+        "velocity": 96.9,
+        "novelty": 0.0
+      },
+      "article_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Tuổi Trẻ",
+        "VietnamPlus"
+      ],
+      "first_seen_at": "2027-01-02T11:17:16+07:00",
+      "last_seen_at": "2027-01-02T13:50:00+07:00",
+      "why_hot": [
+        "2 nguồn báo cùng đề cập",
+        "xuất hiện 2 bài trong ngày"
+      ],
+      "articles": [
+        {
+          "title": "Tòa án Trung Quốc tuyên bố Tập đoàn Bất động sản Evergrande phá sản",
+          "url": "https://tuoitre.vn/toa-an-trung-quoc-tuyen-bo-tap-doan-bat-dong-san-evergrande-pha-san-100270102130844821.htm",
+          "source": "Tuổi Trẻ"
+        },
+        {
+          "title": "Tòa án Trung Quốc tuyên bố Tập đoàn bất động sản Evergrande phá sản",
+          "url": "https://www.vietnamplus.vn/toa-an-trung-quoc-tuyen-bo-tap-doan-bat-dong-san-evergrande-pha-san-post1157983.vnp",
+          "source": "VietnamPlus"
+        }
+      ]
+    }
+  ]
+}
